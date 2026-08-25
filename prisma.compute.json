@@ -1,0 +1,12 @@
+{
+  "region": "us-east-1",
+  "app": {
+    "name": "agenda-universitaria-next",
+    "root": "agenda-universitaria-next",
+    "framework": "nextjs",
+    "httpPort": 3000,
+    "build": {
+      "command": "npm run build"
+    }
+  }
+}
