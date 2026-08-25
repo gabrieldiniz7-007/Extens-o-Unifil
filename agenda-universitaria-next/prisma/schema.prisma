@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Usuario {
+  id       Int       @id @default(autoincrement())
+  nome     String
+  email    String    @unique
+  senha    String
+  perfil   Perfil
+  polo     String
+  criadoEm DateTime  @default(now())
+  reservas Reserva[]
+}
+
+model Reserva {
+  id            Int           @id @default(autoincrement())
+  diaSemana     String
+  polo          String
+  sala          String
+  horarioInicio String
+  horarioFim    String
+  descricao     String
+  curso         String
+  responsavel   String
+  status        StatusReserva @default(RASCUNHO)
+  usuarioId     Int
+  criadoEm      DateTime      @default(now())
+  atualizadoEm  DateTime      @updatedAt
+  usuario       Usuario       @relation(fields: [usuarioId], references: [id])
+}
+
+enum Perfil {
+  ALUNO
+  PROFESSOR
+  LABORATORISTA
+}
+
+enum StatusReserva {
+  RASCUNHO
+  PENDENTE
+  CONFIRMADA
+  CANCELADA
+}

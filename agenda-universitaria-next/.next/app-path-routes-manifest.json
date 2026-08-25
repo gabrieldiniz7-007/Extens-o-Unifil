@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/cadastro/route": "/api/cadastro",
+  "/api/login/route": "/api/login",
+  "/api/reservas/[id]/route": "/api/reservas/[id]",
+  "/api/reservas/route": "/api/reservas",
+  "/cadastro/page": "/cadastro",
+  "/icon.png/route": "/icon.png",
+  "/login/page": "/login",
+  "/page": "/",
+  "/portal-aluno/page": "/portal-aluno",
+  "/portal-laboratorista/page": "/portal-laboratorista",
+  "/portal-professor/page": "/portal-professor"
+}

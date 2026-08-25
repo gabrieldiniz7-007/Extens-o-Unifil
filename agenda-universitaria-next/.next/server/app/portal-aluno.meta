@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/portal-aluno/layout,_N_T_/portal-aluno/page,_N_T_/portal-aluno"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/portal-aluno/__PAGE__",
+    "/portal-aluno",
+    "/_index",
+    "/_head"
+  ]
+}
