@@ -35,6 +35,5 @@ export default function LoginPage() {
       {erro && <p className="error-message">{erro}</p>}
       <div className="actions between"><Link className="text-link" href="/cadastro">Criar minha conta</Link><button className="btn primary" disabled={carregando}>{carregando ? "Entrando..." : "Entrar"}</button></div>
     </form>
-    <p className="form-note">Demonstração sem banco de dados: os dados ficam salvos apenas neste navegador. Contas de teste — <strong>gabriel@unifil.com.br</strong> (professor), <strong>laboratorio@unifil.com.br</strong> (laboratorista) e <strong>joao.pedro@edu.unifil.br</strong> (aluno), todas com a senha <strong>123456</strong>.</p>
   </section></main>;
 }
